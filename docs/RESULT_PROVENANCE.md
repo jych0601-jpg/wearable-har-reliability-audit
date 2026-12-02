@@ -71,4 +71,4 @@ This keeps the public release reviewable while preserving the manuscript-facing 
 
 ## Release provenance
 
-The current repository is a pre-release snapshot. After final checks, `v1.0.0` will define the archival manuscript-supporting repository state. That release will be deposited in Zenodo, and its DOI will be recorded in the manuscript and citation metadata.
+Release `v1.0.1` defines the archival state of the materials described above and is deposited on Zenodo at [doi:10.5281/zenodo.22874323](https://doi.org/10.5281/zenodo.22874323). Release `v1.1.0` leaves these materials unchanged and adds the revision materials in `revision/`, with their own `SHA256SUMS`.

@@ -24,6 +24,8 @@ No classifier is trained by these scripts; they run on derived records.
 - `LICENSE`: copyright holder name standardized to YeChan Jo
 - `CITATION.cff` and `.zenodo.json`: version 1.1.0 metadata with both authors
 - `.gitignore` added
+- `.gitattributes` keeps `revision/` byte-identical to the Zenodo archive so `revision/SHA256SUMS` verifies on every platform
+- `README.md` and `docs/` updated to state the current release status
 
 ## Data policy
 

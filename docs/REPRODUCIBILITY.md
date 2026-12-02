@@ -65,4 +65,4 @@ The internal research archive remains the authoritative complete record for fit-
 
 ## Release and DOI
 
-After final repository checks, a `v1.0.0` GitHub release will be created and archived on Zenodo. The Zenodo DOI will then be added to the manuscript and citation metadata.
+Version 1.0.1 is archived on Zenodo at [doi:10.5281/zenodo.22874323](https://doi.org/10.5281/zenodo.22874323). Version 1.1.0 adds the revision materials in `revision/`, which run without the external datasets; see `revision/README.md`. Its Zenodo DOI will be added to `README.md` and `CITATION.cff` when the record is published.
