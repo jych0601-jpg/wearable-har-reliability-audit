@@ -3,6 +3,8 @@ message: "Please cite version 1.1.0 of this software and its version-specific Ze
 title: "Temperature scaling for unseen users in wearable activity recognition: reproducibility materials"
 type: software
 version: "1.1.0"
+doi: 10.5281/zenodo.24744555
+date-released: 2026-12-02
 authors:
   - family-names: Jo
     given-names: YeChan

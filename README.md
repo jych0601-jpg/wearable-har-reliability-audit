@@ -2,7 +2,7 @@
 
 ## Version 1.1.0 (revision)
 
-Version 1.1.0 accompanies the revised manuscript *Evaluation protocol and the apparent benefit of temperature scaling for unseen users in wearable activity recognition* by YeChan Jo and Jhonghyun An. The reproducibility materials are in [`revision/`](revision/); see [`revision/README.md`](revision/README.md) and [`docs/RELEASE_NOTES_v1.1.0.md`](docs/RELEASE_NOTES_v1.1.0.md).
+Version 1.1.0 accompanies the revised manuscript *Evaluation protocol and the apparent benefit of temperature scaling for unseen users in wearable activity recognition* by YeChan Jo and Jhonghyun An. It is archived on Zenodo at [doi:10.5281/zenodo.24744555](https://doi.org/10.5281/zenodo.24744555). The reproducibility materials are in [`revision/`](revision/); see [`revision/README.md`](revision/README.md) and [`docs/RELEASE_NOTES_v1.1.0.md`](docs/RELEASE_NOTES_v1.1.0.md).
 
 ```sh
 cd revision
@@ -159,7 +159,7 @@ This script checks compact headline values. See the evidence-freeze manifests fo
 
 ## Release status
 
-Version 1.0.1 is released and archived on Zenodo at [doi:10.5281/zenodo.22874323](https://doi.org/10.5281/zenodo.22874323). Version 1.1.0 adds the revision materials in `revision/`; its Zenodo DOI will be added here and to `CITATION.cff` when the record is published.
+Version 1.0.1 is released and archived on Zenodo at [doi:10.5281/zenodo.22874323](https://doi.org/10.5281/zenodo.22874323). Version 1.1.0 adds the revision materials in `revision/` and is archived at [doi:10.5281/zenodo.24744555](https://doi.org/10.5281/zenodo.24744555).
 
 ## License
 
@@ -167,4 +167,4 @@ Repository-authored code and documentation are released under the MIT License. T
 
 ## Citation
 
-Citation metadata are provided in `CITATION.cff`. Cite v1.0.1 as [doi:10.5281/zenodo.22874323](https://doi.org/10.5281/zenodo.22874323); the v1.1.0 DOI will be added after its Zenodo record is published.
+Citation metadata are provided in `CITATION.cff`. Cite v1.1.0 as [doi:10.5281/zenodo.24744555](https://doi.org/10.5281/zenodo.24744555) and v1.0.1 as [doi:10.5281/zenodo.22874323](https://doi.org/10.5281/zenodo.22874323).

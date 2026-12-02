@@ -5,8 +5,8 @@
 - [x] `reproduce_primary_signflip.py`, `reproduce_ts.py`, `reproduce_revision_summaries.py` and `scripts/verify_public_results.py` pass.
 - [x] Privacy scan of the repository and the release archive: no personal e-mail addresses, local paths or credentials.
 - [x] New commits use the GitHub no-reply address.
-- [ ] Reserve and publish the v1.1.0 Zenodo record (new version of v1.0.1).
-- [ ] Add the v1.1.0 DOI to `README.md`, `CITATION.cff` and the release notes.
+- [x] Reserve and publish the v1.1.0 Zenodo record (new version of v1.0.1): doi:10.5281/zenodo.24744555.
+- [x] Add the v1.1.0 DOI to `README.md`, `CITATION.cff` and the release notes.
 - [ ] Merge `release/v1.1.0`, then create tag and GitHub release `v1.1.0`.
 
 # v1.0.1 release checklist

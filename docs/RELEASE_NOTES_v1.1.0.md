@@ -36,4 +36,6 @@ The release does not redistribute UCI HAR or WISDM source observations.
 
 ## Zenodo
 
-Previous version: https://doi.org/10.5281/zenodo.22874323
+- This version: https://doi.org/10.5281/zenodo.24744555
+- Previous version: https://doi.org/10.5281/zenodo.22874323
+- All versions (concept DOI): https://doi.org/10.5281/zenodo.22874322
