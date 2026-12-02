@@ -1,0 +1,3 @@
+# Keep the v1.1.0 package byte-identical to the Zenodo archive so that
+# revision/SHA256SUMS verifies on every platform.
+revision/** -text
