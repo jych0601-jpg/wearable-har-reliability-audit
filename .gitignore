@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.ipynb_checkpoints/
+
+# outputs written by revision/reproduce_ts.py
+revision/reproduced_ts.csv
+revision/reproduction_check.json

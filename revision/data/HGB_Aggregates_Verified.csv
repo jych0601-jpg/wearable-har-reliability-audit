@@ -1,0 +1,9 @@
+﻿dataset,method,contrast,delta_macro_f1,delta_brier,delta_nll
+uci_har,raw,early_stopping_false_minus_frozen_auto,0.0,0.0,0.0
+uci_har,raw,manual_grouped_inner_validation_minus_frozen_auto,-0.017981387957629956,0.014463237859185882,-0.07295025547536463
+uci_har,temp,early_stopping_false_minus_frozen_auto,0.0,0.0,0.0
+uci_har,temp,manual_grouped_inner_validation_minus_frozen_auto,-0.017981387957629956,0.022741725129413307,0.06754934736217458
+wisdm_watch_accel,raw,early_stopping_false_minus_frozen_auto,0.009156282859659404,0.05602732437299006,0.7749978336511573
+wisdm_watch_accel,raw,manual_grouped_inner_validation_minus_frozen_auto,-0.01042298268901969,-0.015284477691447307,-0.20372514027709937
+wisdm_watch_accel,temp,early_stopping_false_minus_frozen_auto,0.009156282859659404,-0.009210436850650993,-0.027951638788541944
+wisdm_watch_accel,temp,manual_grouped_inner_validation_minus_frozen_auto,-0.01042298268901969,0.024571703929089594,0.06262440286046014

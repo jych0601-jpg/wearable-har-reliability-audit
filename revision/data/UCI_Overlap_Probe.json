@@ -1,0 +1,12 @@
+{
+  "n_windows": 10299,
+  "verified_64_sample_overlap_edges": 9442,
+  "ambiguous_successor_windows": 0,
+  "connected_components": 857,
+  "component_size_min": 1,
+  "component_size_median": 12.0,
+  "component_size_max": 29,
+  "isolated_windows": 1,
+  "evidence": "Exact equality of all 3 total-acceleration axes for 64 consecutive samples; participant identity matches. Components are signal-overlap groups, not invented sessions.",
+  "created_utc": "2026-09-13T14:00:09.288309+00:00"
+}

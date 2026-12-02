@@ -1,5 +1,21 @@
 # Wearable HAR Reliability Audit
 
+## Version 1.1.0 (revision)
+
+Version 1.1.0 accompanies the revised manuscript *Evaluation protocol and the apparent benefit of temperature scaling for unseen users in wearable activity recognition* by YeChan Jo and Jhonghyun An. The reproducibility materials are in [`revision/`](revision/); see [`revision/README.md`](revision/README.md) and [`docs/RELEASE_NOTES_v1.1.0.md`](docs/RELEASE_NOTES_v1.1.0.md).
+
+```sh
+cd revision
+python -m pip install -r requirements.txt
+python reproduce_primary_signflip.py
+python reproduce_ts.py
+python reproduce_revision_summaries.py
+```
+
+The sections below document the original v1.0.1 release ([doi:10.5281/zenodo.22874323](https://doi.org/10.5281/zenodo.22874323)), which remains unchanged.
+
+## Original release documentation (v1.0.1)
+
 Public reproducibility materials for the manuscript:
 
 **Evaluation Protocol Changes Probability Reliability for New-User Wearable Human Activity Recognition**

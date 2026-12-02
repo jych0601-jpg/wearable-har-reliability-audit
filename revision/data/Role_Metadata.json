@@ -1,0 +1,281 @@
+[
+  {
+    "file": "uci_har__subject_disjoint__f0__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 2144,
+      "n_inner_fit_subjects": 14,
+      "n_inner_validation_subjects": 4
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f0__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 2144,
+      "n_inner_fit_subjects": 14,
+      "n_inner_validation_subjects": 4
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f1__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 2056,
+      "n_inner_fit_subjects": 14,
+      "n_inner_validation_subjects": 4
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f2__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 2107,
+      "n_inner_fit_subjects": 14,
+      "n_inner_validation_subjects": 4
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f3__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 2030,
+      "n_inner_fit_subjects": 14,
+      "n_inner_validation_subjects": 4
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f4__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 1962,
+      "n_inner_fit_subjects": 14,
+      "n_inner_validation_subjects": 4
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f0__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 3524,
+      "n_inner_fit_subjects": 26,
+      "n_inner_validation_subjects": 7
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f1__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 3607,
+      "n_inner_fit_subjects": 24,
+      "n_inner_validation_subjects": 7
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f2__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 3615,
+      "n_inner_fit_subjects": 22,
+      "n_inner_validation_subjects": 6
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f3__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 3616,
+      "n_inner_fit_subjects": 22,
+      "n_inner_validation_subjects": 6
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f4__grouped_validation.json",
+    "fields": {
+      "inner_subject_overlap": false,
+      "n_calibration": 3849,
+      "n_inner_fit_subjects": 24,
+      "n_inner_validation_subjects": 6
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f0__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 2144,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f0__frozen_auto.json",
+    "fields": {
+      "n_calibration": 2144,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f1__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 2056,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f1__frozen_auto.json",
+    "fields": {
+      "n_calibration": 2056,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f2__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 2107,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f2__frozen_auto.json",
+    "fields": {
+      "n_calibration": 2107,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f3__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 2030,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f3__frozen_auto.json",
+    "fields": {
+      "n_calibration": 2030,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f4__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 1962,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "uci_har__subject_disjoint__f4__frozen_auto.json",
+    "fields": {
+      "n_calibration": 1962,
+      "n_calibration_subjects": 6,
+      "n_test_subjects": 6,
+      "n_train_subjects": 18
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f0__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 3524,
+      "n_calibration_subjects": 8,
+      "n_test_subjects": 9,
+      "n_train_subjects": 33
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f0__frozen_auto.json",
+    "fields": {
+      "n_calibration": 3524,
+      "n_calibration_subjects": 8,
+      "n_test_subjects": 9,
+      "n_train_subjects": 33
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f1__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 3607,
+      "n_calibration_subjects": 11,
+      "n_test_subjects": 8,
+      "n_train_subjects": 31
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f1__frozen_auto.json",
+    "fields": {
+      "n_calibration": 3607,
+      "n_calibration_subjects": 11,
+      "n_test_subjects": 8,
+      "n_train_subjects": 31
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f2__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 3615,
+      "n_calibration_subjects": 11,
+      "n_test_subjects": 11,
+      "n_train_subjects": 28
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f2__frozen_auto.json",
+    "fields": {
+      "n_calibration": 3615,
+      "n_calibration_subjects": 11,
+      "n_test_subjects": 11,
+      "n_train_subjects": 28
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f3__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 3616,
+      "n_calibration_subjects": 11,
+      "n_test_subjects": 11,
+      "n_train_subjects": 28
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f3__frozen_auto.json",
+    "fields": {
+      "n_calibration": 3616,
+      "n_calibration_subjects": 11,
+      "n_test_subjects": 11,
+      "n_train_subjects": 28
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f4__early_stopping_false.json",
+    "fields": {
+      "n_calibration": 3849,
+      "n_calibration_subjects": 9,
+      "n_test_subjects": 11,
+      "n_train_subjects": 30
+    }
+  },
+  {
+    "file": "wisdm_watch_accel__subject_disjoint__f4__frozen_auto.json",
+    "fields": {
+      "n_calibration": 3849,
+      "n_calibration_subjects": 9,
+      "n_test_subjects": 11,
+      "n_train_subjects": 30
+    }
+  }
+]
